@@ -466,7 +466,7 @@ GO
 
 
 
------ customization
+-- Customization
 
 ALTER TABLE ORDER_ITEMS
 ADD UNIT_PRICE DECIMAL(10,2);
